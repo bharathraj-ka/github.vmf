@@ -13,7 +13,9 @@
     "type-check": "tsc --noEmit",
     "db:seed": "tsx scripts/seed.ts",
     "db:reset": "tsx scripts/reset.ts",
-    "demo": "tsx scripts/demo.ts"
+    "demo": "tsx scripts/demo.ts",
+    "verify-deps": "node scripts/verify-deps.js",
+    "test-install": "node scripts/test-install.js"
   },
   "dependencies": {
     "next": "14.0.4",
@@ -30,10 +32,9 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
     "tailwind-merge": "^2.2.0",
+    "@radix-ui/react-slot": "^1.0.2",
     "lucide-react": "^0.303.0",
     "@radix-ui/react-avatar": "^1.0.4",
-    "@radix-ui/react-button": "^1.0.4",
-    "@radix-ui/react-card": "^1.0.4",
     "@radix-ui/react-dialog": "^1.0.5",
     "@radix-ui/react-dropdown-menu": "^2.0.6",
     "@radix-ui/react-label": "^2.0.2",
@@ -43,12 +44,12 @@
     "@radix-ui/react-switch": "^1.0.3",
     "@radix-ui/react-tabs": "^1.0.4",
     "@radix-ui/react-toast": "^1.1.5",
-    "@radix-ui/react-tooltip": "^1.0.7",
     "framer-motion": "^10.16.16",
     "recharts": "^2.8.0",
     "socket.io": "^4.7.4",
     "socket.io-client": "^4.7.4",
     "firebase": "^10.7.1",
+    "firebase-admin": "^12.0.0",
     "axios": "^1.6.2",
     "cheerio": "^1.0.0-rc.12",
     "playwright": "^1.40.1",
@@ -67,11 +68,7 @@
     "react-syntax-highlighter": "^15.5.0",
     "openai": "^4.20.1",
     "@anthropic-ai/sdk": "^0.9.1",
-    "langchain": "^0.0.208",
-    "langchain-community": "^0.0.12",
-    "langchain-openai": "^0.0.8",
-    "langchain-anthropic": "^0.0.8",
-    "langchain-ollama": "^0.0.1",
+
     "stripe": "^14.9.0",
     "nodemailer": "^6.9.7",
     "multer": "^1.4.5-lts.1",
@@ -80,7 +77,7 @@
     "cors": "^2.8.5",
     "compression": "^1.7.4",
     "express": "^4.18.2",
-    "socket.io": "^4.7.4"
+    "next-themes": "^0.2.1"
   },
   "devDependencies": {
     "eslint": "^8.56.0",
@@ -96,6 +93,7 @@
     "tsx": "^4.6.2",
     "prettier": "^3.1.1",
     "@typescript-eslint/eslint-plugin": "^6.15.0",
-    "@typescript-eslint/parser": "^6.15.0"
+    "@typescript-eslint/parser": "^6.15.0",
+    "tailwindcss-animate": "^1.0.7"
   }
 }
